@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>NutriFit - Healthy Recipes</title>
+    <link rel="icon" href="assets/icon.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">NUTRI<span>FIT</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Shop <span style="font-size:8px;">▼</span></a>
+            <a href="story.html">Our story</a>
+            <a href="recipes.html">Recipes</a>
+            <a href="recipes.html#contact">Contact</a>
+        </nav>
+        <div class="header-icons">
+            <input type="text" id="global-search" placeholder="Search products...">
+            <span class="action-btn" title="Wishlist" onclick="viewWishlist()">
+                <img src="assets/wish.png" class="header-icon">
+                <span id="wishlist-count">(0)</span>
+            </span>
+            <span class="action-btn" title="Cart" onclick="viewOrders()">
+                <img src="assets/buy.png" class="header-icon">
+                <span id="order-count">(0)</span>
+            </span>
+        </div>
+    </header>
+
+    <div class="products-banner" style="background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1200');">
+        <h2>HEALTHY RECIPES</h2>
+    </div>
+
+    <main class="shop-container-full">
+        <div style="text-align:center; max-width: 600px; margin: 40px auto 60px;">
+            <h3 style="font-size: 32px; color:#111; margin-bottom: 15px; font-weight: 800;">Fuel Your Body Right</h3>
+            <p style="color:#555; font-size: 16px;">Discover delicious, high-protein recipes integrated flawlessly with NutriFit supplements.</p>
+        </div>
+
+        <div class="recipe-grid">
+            <div class="recipe-card">
+                <img src="assets/dbery.png" class="recipe-img">
+                <div class="recipe-info">
+                    <h4 class="recipe-title">Vanilla Isolate Berry Smoothie</h4>
+                    <p class="recipe-desc">A refreshing 40g protein kickstart utilizing our Premium Whey Vanilla Isolate blended with fresh wild berries, chia seeds, and almond milk.</p>
+                </div>
+            </div>
+            <div class="recipe-card">
+                <img src="assets/sha.png" class="recipe-img">
+                <div class="recipe-info">
+                    <h4 class="recipe-title">Keto Hazelnut Protein Bowls</h4>
+                    <p class="recipe-desc">Satisfy sweet cravings entirely guilt-free! Incorporating our Keto Hazelnut Cacao Spread layered with pure organic flax seeds and overnight oats.</p>
+                </div>
+            </div>
+            <div class="recipe-card">
+                <img src="assets/pan.png" class="recipe-img">
+                <div class="recipe-info">
+                    <h4 class="recipe-title">Berry Protein Pancakes</h4>
+                    <p class="recipe-desc">Fuel optimal recovery utilizing our premium Matcha Green Tea Extract, woven straight into a gluten-free pancake mix bound with egg whites.</p>
+                </div>
+            </div>
+            <div class="recipe-card">
+                <img src="assets/bite.png" class="recipe-img">
+                <div class="recipe-info">
+                    <h4 class="recipe-title">Vegan Peanut Butter Bites</h4>
+                    <p class="recipe-desc">No-bake energy balls made with 100% Crunchy Peanut Butter, rolled oats, and sprinkled with crushed chia seeds. High fiber and rich.</p>
+                </div>
+            </div>
+            <div class="recipe-card">
+                <img src="https://images.unsplash.com/photo-1493770348161-369560ae357d?auto=format&fit=crop&w=400" class="recipe-img">
+                <div class="recipe-info">
+                    <h4 class="recipe-title">Gluten-Free Quinoa Salad</h4>
+                    <p class="recipe-desc">A light but extremely filling lunch option using our Organic Gluten-Free Quinoa tossed with fresh greens and a lemon-tahini dressing.</p>
+                </div>
+            </div>
+            <div class="recipe-card">
+                <img src="https://images.unsplash.com/photo-1511690656952-34342bb7c2f2?auto=format&fit=crop&w=400" class="recipe-img">
+                <div class="recipe-info">
+                    <h4 class="recipe-title">Watermelon BCAA Slush</h4>
+                    <p class="recipe-desc">Keep hydrated during intense summer workouts. Just blend ice chunks with our BCAA Amino Acids and raw fresh mint leaves.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="recipe-contact-box">
+            <h3 style="font-size: 28px; color: #111; margin-bottom: 15px; font-weight: 700;">Have a Recipe Question?</h3>
+            <p style="color: #666; font-size: 16px;">Our nutritionists are here to help you get the most out of your NutriFit products.</p>
+            <div class="recipe-contact-grid">
+                <div class="contact-item">
+                    <strong>Email Us</strong>
+                    <a href="mailto:recipes@nutrifit.com">recipes@nutrifit.com</a>
+                </div>
+                <div class="contact-item">
+                    <strong>Call Us</strong>
+                    <span>+91 999000 0000</span>
+                </div>
+                <div class="contact-item">
+                    <strong>Support Hours</strong>
+                    <span style="color: #666;">Mon - Sat: 9am - 7pm</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <div class="col">
+                <h4>LINKS</h4>
+                <a href="#">About us</a>
+                <a href="recipes.html#contact">Contact us</a>
+                <a href="#">Customer Service</a>
+                <a href="#">FAQs</a>
+            </div>
+            <div class="col">
+                <h4>INFORMATION</h4>
+                <a href="#">Terms of Service</a>
+                <a href="#">Refund policy</a>
+                <a href="#">Press</a>
+            </div>
+            <div class="payment-icons">
+                <img src="assets/visa.png" alt="Visa">
+                <img src="assets/gpay.png" alt="Google Pay">
+                <img src="assets/rupay.png" alt="RuPay">
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="socials">
+                <a href="#">f</a> <a href="#">t</a> <a href="#">i</a>
+            </div>
+            <p>© 2026 NutriFit.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

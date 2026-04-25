@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>NutriFit - Product Details</title>
+    <link rel="icon" href="assets/icon.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">NUTRI<span>FIT</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Shop <span style="font-size:8px;">▼</span></a>
+            <a href="story.html">Our story</a>
+            <a href="recipes.html">Recipes</a>
+            <a href="recipes.html#contact">Contact</a>
+        </nav>
+        <div class="header-icons">
+            <input type="text" id="global-search" placeholder="Search products...">
+            <span class="action-btn" title="Wishlist" onclick="viewWishlist()">
+                <img src="assets/wish.png" class="header-icon">
+                <span id="wishlist-count">(0)</span>
+            </span>
+            <span class="action-btn" title="Cart" onclick="viewOrders()">
+                <img src="assets/buy.png" class="header-icon">
+                <span id="order-count">(0)</span>
+            </span>
+        </div>
+    </header>
+
+    <div class="breadcrumb">
+        Shop > <span id="breadcrumb-name">Product</span>
+    </div>
+
+    <main class="product-detail-container" id="product-detail-container">
+        <div class="pd-top">
+            <div class="pd-images">
+                <img id="pd-image" src="" alt="Main Image" class="main-img">
+            </div>
+            <div class="pd-info">
+                <h2 id="pd-title">Title</h2>
+                <div class="pd-price-block">
+                    <span id="pd-price" class="current-price"></span>
+                    <span id="pd-old-price" class="old-price"></span>
+                </div>
+                <div id="pd-rating" class="pd-rating"></div>
+                <p class="pd-short-desc">Your new nutritional BFF! You can add this to virtually everything. Try it with your morning oatmeal, as a post-workout recovery shake, or mixed directly into your favorite smoothie recipes.</p>
+
+                <div class="pd-actions">
+                    <button class="btn-add">ADD TO CART</button>
+                    <button class="btn-buy" id="pdBuyBtn">Buy Now</button>
+                </div>
+                <div class="pd-wishlist" id="pdWishlistBtn" style="transition:0.2s;">♡ WISHLIST</div>
+                <div class="pd-share">SHARE: <strong style="margin-left: 5px;">f</strong><strong>t</strong><strong>p</strong></div>
+            </div>
+        </div>
+
+        <div class="pd-tabs">
+            <div class="tab-headers">
+                <span class="active" onclick="document.getElementById('tab-desc').style.display='block'; document.getElementById('tab-reviews').style.display='none'; this.classList.add('active'); this.nextElementSibling.classList.remove('active');">DESCRIPTION</span>
+                <span onclick="document.getElementById('tab-desc').style.display='none'; document.getElementById('tab-reviews').style.display='block'; this.classList.add('active'); this.previousElementSibling.classList.remove('active');">REVIEWS & COMMENTS</span>
+            </div>
+            <div class="tab-content">
+                <div id="tab-desc" style="display:block;">
+                    <h3 style="margin-bottom:15px; color:#111;">Description</h3>
+                    <p style="margin-bottom:15px; line-height: 1.8;"><strong>Your perfect supplement!</strong> Add this to your daily regimen. Our premium formulas have been evaluated rigorously. You can add this directly to your milk, water, or use it as an ingredient in your own homemade smoothies, this supplement is versatile and we encourage you to experiment.</p>
+                    <p style="margin-bottom:15px; line-height: 1.8;"><strong>INGREDIENTS:</strong> WHEY PROTEIN ISOLATE, NATURAL FLAVORS, SUCRALOSE, SUNFLOWER LECITHIN, NON-GMO SOYBEANS, CHILI POWDER.</p>
+                    <p style="line-height: 1.8;">PRODUCT SEPARATION IS NORMAL. REFRIGERATE AFTER OPENING.</p>
+                </div>
+
+                <div id="tab-reviews" style="display:none;">
+                    <h3 style="margin-bottom:20px; color:#111;">Customer Reviews & Comments</h3>
+
+                    <div style="margin-bottom:20px; border-bottom:1px solid #eee; padding-bottom:15px;">
+                        <span style="color:#e56b3e; font-size:16px;">★★★★★</span>
+                        <h4 style="margin:5px 0; color:#111;">"Absolutely changing my life."</h4>
+                        <p style="font-size:13px; color:#666;"><strong>Sarah M.</strong> - Verified Buyer</p>
+                        <p style="margin-top:10px; line-height:1.6;">I've tried numerous brands over the years but the quality here is unmatched. It mixes flawlessly and tastes like dessert. Highly recommend adding it to your cart!</p>
+                    </div>
+
+                    <div style="margin-bottom:20px; border-bottom:1px solid #eee; padding-bottom:15px;">
+                        <span style="color:#e56b3e; font-size:16px;">★★★★★</span>
+                        <h4 style="margin:5px 0; color:#111;">"Cleanest ingredients available."</h4>
+                        <p style="font-size:13px; color:#666;"><strong>David T.</strong> - Verified Buyer</p>
+                        <p style="margin-top:10px; line-height:1.6;">Stands by their word. No funny stomach feelings, no extra sugars, just pure macros. This is permanently on my wishlist.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <div class="col">
+                <h4>LINKS</h4>
+                <a href="#">About us</a>
+                <a href="recipes.html#contact">Contact us</a>
+                <a href="#">Customer Service</a>
+                <a href="#">FAQs</a>
+            </div>
+            <div class="col">
+                <h4>INFORMATION</h4>
+                <a href="#">Terms of Service</a>
+                <a href="#">Refund policy</a>
+                <a href="#">Press</a>
+            </div>
+            <div class="payment-icons">
+                <img src="assets/visa.png" alt="Visa">
+                <img src="assets/gpay.png" alt="Google Pay">
+                <img src="assets/rupay.png" alt="RuPay">
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="socials">
+                <a href="#">f</a> <a href="#">t</a> <a href="#">i</a>
+            </div>
+            <p>© 2026 NutriFit.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

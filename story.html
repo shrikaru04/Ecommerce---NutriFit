@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>NutriFit - Our Story</title>
+    <link rel="icon" href="assets/icon.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">NUTRI<span>FIT</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Shop <span style="font-size:8px;">▼</span></a>
+            <a href="story.html">Our story</a>
+            <a href="recipes.html">Recipes</a>
+            <a href="recipes.html#contact">Contact</a>
+        </nav>
+        <div class="header-icons">
+            <input type="text" id="global-search" placeholder="Search products...">
+            <span class="action-btn" title="Wishlist" onclick="viewWishlist()">
+                <img src="assets/wish.png" class="header-icon">
+                <span id="wishlist-count">(0)</span>
+            </span>
+            <span class="action-btn" title="Cart" onclick="viewOrders()">
+                <img src="assets/buy.png" class="header-icon">
+                <span id="order-count">(0)</span>
+            </span>
+        </div>
+    </header>
+
+    <div class="products-banner" style="background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200');">
+        <h2>OUR STORY</h2>
+    </div>
+
+    <main class="story-container">
+        <h3 class="story-title">Redefining the Quality of Your Diet</h3>
+        <p>Founded in 2024, NutriFit was born out of a simple observation: the fitness space was flooded with confusing ingredients, excessive sugars, and subpar nutrition. We wanted to build a sanctuary for pure, high-quality dietary foods that you can genuinely trust, seamlessly combining health and exceptional taste.</p>
+
+        <div class="story-split">
+            <img src="assets/stry.png" class="story-img" alt="Team">
+            <div class="story-text">
+                <h4>Locally Sourced, Globally Inspired</h4>
+                <p>We source our ingredients responsibly, working meticulously to ensure that every protein powder, energy bar, and wholesome supplement passing through our doors maintains complete transparency. We test rigorously. No fillers, no shortcuts.</p>
+            </div>
+        </div>
+        <p>We believe your body is a temple and every calorie consumed should actively work for your well-being. Thank you for making NutriFit your daily nutritional companion. Let's grow stronger, together.</p>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <div class="col">
+                <h4>LINKS</h4>
+                <a href="#">About us</a>
+                <a href="recipes.html#contact">Contact us</a>
+                <a href="#">Customer Service</a>
+                <a href="#">FAQs</a>
+            </div>
+            <div class="col">
+                <h4>INFORMATION</h4>
+                <a href="#">Terms of Service</a>
+                <a href="#">Refund policy</a>
+                <a href="#">Press</a>
+            </div>
+            <div class="payment-icons">
+                <img src="assets/visa.png" alt="Visa">
+                <img src="assets/gpay.png" alt="Google Pay">
+                <img src="assets/rupay.png" alt="RuPay">
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="socials">
+                <a href="#">f</a> <a href="#">t</a> <a href="#">i</a>
+            </div>
+            <p>© 2026 NutriFit.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

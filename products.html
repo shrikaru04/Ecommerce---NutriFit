@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>NutriFit - Products</title>
+    <link rel="icon" href="assets/icon.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">NUTRI<span>FIT</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Shop <span style="font-size:8px;">▼</span></a>
+            <a href="story.html">Our story</a>
+            <a href="recipes.html">Recipes</a>
+            <a href="recipes.html#contact">Contact</a>
+        </nav>
+        <div class="header-icons">
+            <input type="text" id="global-search" placeholder="Search products...">
+            <span class="action-btn" title="Wishlist" onclick="viewWishlist()">
+                <img src="assets/wish.png" class="header-icon">
+                <span id="wishlist-count">(0)</span>
+            </span>
+            <span class="action-btn" title="Cart" onclick="viewOrders()">
+                <img src="assets/buy.png" class="header-icon">
+                <span id="order-count">(0)</span>
+            </span>
+        </div>
+    </header>
+
+  
+    <div class="products-banner">
+        <h2>PRODUCTS</h2>
+    </div>
+
+    <main class="shop-container-full">
+        
+        <div class="toolbar-section">
+            <div class="product-count">Products (16)</div>
+            <div class="toolbar-controls">
+                <div class="toolbar-left">
+                    <button class="filter-btn" id="filterToggleBtn"><span>≡</span> Filter</button>
+                    <div class="view-options">
+                        <span class="grid-view active">⊞</span>
+                        <span class="list-view">☰</span>
+                    </div>
+                </div>
+                <div class="toolbar-right">
+                    <label for="sort-select">Sort By:</label>
+                    <select id="sort-select">
+                        <option value="alpha-asc">Alphabetically, A-Z</option>
+                        <option value="alpha-desc">Alphabetically, Z-A</option>
+                        <option value="price-low">Price, low to high</option>
+                        <option value="price-high">Price, high to low</option>
+                    </select>
+                </div>
+            </div>
+
+       
+            <div class="filter-panel" id="filterPanel">
+                <div class="filter-col">
+                    <h4 class="filter-title">Categories</h4>
+                    <label><input type="checkbox" class="filter-cb"> Protein Powder</label>
+                    <label><input type="checkbox" class="filter-cb"> Supplements</label>
+                    <label><input type="checkbox" class="filter-cb"> Spreads & Butter</label>
+                    <label><input type="checkbox" class="filter-cb"> Energy Bars</label>
+                </div>
+                <div class="filter-col">
+                    <h4 class="filter-title">Type</h4>
+                    <label><input type="checkbox" class="filter-cb"> Single Pack</label>
+                    <label><input type="checkbox" class="filter-cb"> Multi Set</label>
+                </div>
+                <div class="filter-col">
+                    <h4 class="filter-title">Flavours</h4>
+                    <label><input type="checkbox" class="filter-cb"> Chocolate</label>
+                    <label><input type="checkbox" class="filter-cb"> Vanilla</label>
+                    <label><input type="checkbox" class="filter-cb"> Unflavored</label>
+                </div>
+                <div class="filter-col">
+                    <h4 class="filter-title">Ratings</h4>
+                    <label><input type="checkbox" class="filter-cb"> 4 Stars & Up</label>
+                    <label><input type="checkbox" class="filter-cb"> 5 Stars</label>
+                </div>
+            </div>
+        </div>
+
+        <section class="products-list-full">
+            <div id="shop-product-grid" class="grid"></div>
+        </section>
+    </main>
+
+    
+    <footer>
+        <div class="footer-links">
+            <div class="col">
+                <h4>LINKS</h4>
+                <a href="recipes.html#contact">Contact</a>
+                <a href="recipes.html#contact">Contact us</a>
+                <a href="#">Customer Service</a>
+                <a href="#">FAQs</a>
+            </div>
+            <div class="col">
+                <h4>INFORMATION</h4>
+                <a href="#">Terms of Service</a>
+                <a href="#">Refund policy</a>
+                <a href="#">Press</a>
+            </div>
+            <div class="payment-icons">
+                <img src="assets/visa.png" alt="Visa">
+                <img src="assets/gpay.png" alt="Google Pay">
+                <img src="assets/rupay.png" alt="RuPay">
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="socials">
+                <a href="#">f</a> <a href="#">t</a> <a href="#">i</a>
+            </div>
+            <p>© 2026 NutriFit.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
+
+</html>

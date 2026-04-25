@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>NutriFit - Premium Diet Foods</title>
+    <link rel="icon" href="assets/icon.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">NUTRI<span>FIT</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Shop <span style="font-size:8px;">▼</span></a>
+            <a href="story.html">Our story</a>
+            <a href="recipes.html">Recipes</a>
+            <a href="recipes.html#contact">Contact</a>
+        </nav>
+        <div class="header-icons">
+            <input type="text" id="global-search" placeholder="Search products...">
+            <span class="action-btn" title="Wishlist" onclick="viewWishlist()">
+                <img src="assets/wish.png" class="header-icon">
+                <span id="wishlist-count">(0)</span>
+            </span>
+            <span class="action-btn" title="Orders" onclick="viewOrders()">
+                <img src="assets/buy.png" class="header-icon">
+                <span id="order-count">(0)</span>
+            </span>
+        </div>
+    </header>
+
+    <div class="hero">
+        <div class="hero-image-split">
+            <img src="assets/home1.png" alt="Protein Powders">
+            <img src="assets/hom2.png" alt="Supplements">
+        </div>
+        <div class="hero-text">
+            <h2>Nourish<br>Yourself with<br><strong>PREMIUM</strong><br>Nutrition</h2>
+            <a href="products.html" class="btn-shop">Shop now</a>
+            <p><strong>Free shipping</strong> within<br>India for orders of ₹4500 or more</p>
+        </div>
+    </div>
+
+  
+    <div class="feature-bar">
+        <span>Vegan</span>
+        <span>KETO-friendly</span>
+        <span>Non-GMO</span>
+        <span>Organic protein</span>
+        <span>Gluten-Free</span>
+    </div>
+
+    <section class="promos">
+        <a href="story.html" class="promo-card" style="display:block; text-decoration:none;">
+            <div style="position:relative; overflow:hidden; border-radius:8px;">
+                <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=400"
+                    alt="Our story" style="margin-bottom:0; display:block;">
+                <div style="position:absolute; inset:0; background:rgba(0,0,0,0.4); display:flex; align-items:center; justify-content:center; opacity:0; transition:0.3s;"
+                    onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0'">
+                    <span
+                        style="background:#fff; color:#111; padding:12px 30px; border-radius:4px; font-weight:800; font-size:14px;">READ
+                        STORY ↗</span>
+                </div>
+            </div>
+            <h3 style="margin-top:20px; text-transform:uppercase;">Our story</h3>
+        </a>
+        <a href="recipes.html" class="promo-card" style="display:block; text-decoration:none;">
+            <div style="position:relative; overflow:hidden; border-radius:8px;">
+                <img src="assets/recepie.png" alt="Recipes" style="margin-bottom:0; display:block;">
+                <div style="position:absolute; inset:0; background:rgba(0,0,0,0.4); display:flex; align-items:center; justify-content:center; opacity:0; transition:0.3s;"
+                    onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0'">
+                    <span
+                        style="background:#fff; color:#111; padding:12px 30px; border-radius:4px; font-weight:800; font-size:14px;">VIEW
+                        RECIPES ↗</span>
+                </div>
+            </div>
+            <h3 style="margin-top:20px; text-transform:uppercase;">Recipes</h3>
+        </a>
+    </section>
+
+
+    <h2 class="section-title">Best Sellers</h2>
+    <div id="home-product-grid" class="grid"></div>
+
+
+    <div class="video-banner">
+        <h2>A Scoop a Day for a Protein Boost</h2>
+    </div>
+
+
+    <div class="logos-section">
+        <span class="logo-item" style="color:#004b87;">TORONTO STAR</span>
+        <span class="logo-item" style="font-family:serif;font-style:italic;">edible TORONTO</span>
+        <span class="logo-item" style="color:#e41e26;">CBC</span>
+        <span class="logo-item" style="color:#e63946;">blogTO</span>
+        <span class="logo-item">NATIONAL POST</span>
+        <span class="logo-item" style="color:#212529;">Global</span>
+    </div>
+
+
+    <div class="newsletter-bar">
+        <div class="nl-left">
+            <span class="send-icon">↗</span>
+            <div class="nl-text">
+                <h3>SUBSCRIBE NEWSLETTER</h3>
+                <p>get the latest on sales, new releases and more...</p>
+            </div>
+        </div>
+        <div class="nl-right">
+            <input type="email" placeholder="Enter your mail" id="nl-input">
+            <button onclick="alert('Subscribed successfully!')">SUBSCRIBE</button>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-links">
+            <div class="col">
+                <h4>LINKS</h4>
+                <a href="#">About us</a>
+                <a href="recipes.html#contact">Contact us</a>
+                <a href="#">Customer Service</a>
+                <a href="#">FAQs</a>
+            </div>
+            <div class="col">
+                <h4>INFORMATION</h4>
+                <a href="#">Terms of Service</a>
+                <a href="#">Refund policy</a>
+                <a href="#">Press</a>
+            </div>
+            <div class="payment-icons">
+                <img src="assets/visa.png" alt="Visa">
+                <img src="assets/gpay.png" alt="Google Pay">
+                <img src="assets/rupay.png" alt="RuPay">
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="socials">
+                <a href="#">f</a> <a href="#">t</a> <a href="#">i</a>
+            </div>
+            <p>© 2026 NutriFit.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

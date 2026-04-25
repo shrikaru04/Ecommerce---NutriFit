@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>NutriFit - Shopping Cart</title>
+    <link rel="icon" href="assets/icon.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+ 
+    <header>
+        <div class="logo">NUTRI<span>FIT</span></div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Shop <span style="font-size:8px;">▼</span></a>
+            <a href="story.html">Our story</a>
+            <a href="recipes.html">Recipes</a>
+            <a href="recipes.html#contact">Contact</a>
+        </nav>
+        <div class="header-icons">
+            <input type="text" id="global-search" placeholder="Search products...">
+            <span class="action-btn" title="Wishlist" onclick="viewWishlist()">
+                <img src="assets/wish.png" class="header-icon">
+                <span id="wishlist-count">(0)</span>
+            </span>
+            <span class="action-btn" title="Cart" onclick="viewOrders()">
+                <img src="assets/buy.png" class="header-icon">
+                <span id="order-count">(0)</span>
+            </span>
+        </div>
+    </header>
+
+    <div class="products-banner">
+        <h2>YOUR CART</h2>
+    </div>
+
+    <main class="product-detail-container">
+        <div id="cart-container" style="max-width: 900px; margin: 0 auto; background: #fff; padding: 20px; border-radius: 8px; border: 1px solid #f0f0f0; min-height: 200px;">
+            <!-- Cart items will be loaded here by script.js -->
+        </div>
+
+        <div id="cart-summary" style="margin-top: 40px; padding: 30px; background: #fdfdfd; border: 1px solid #eaeaea; border-radius: 12px; text-align: right; max-width: 900px; margin-left: auto; margin-right: auto; display: none;">
+            <h3 style="font-size: 24px; color: #111; margin-bottom: 10px;">Subtotal: <span id="cart-subtotal">₹0</span></h3>
+            <p style="color: #666; margin-bottom: 25px;">Shipping & taxes calculated at checkout</p>
+            <button class="btn-buy" onclick="window.location.href='success.html'" style="padding: 15px 60px; font-size: 16px;">PROCEED TO CHECKOUT</button>
+        </div>
+    </main>
+
+  
+    <footer>
+        <div class="footer-links">
+            <div class="col">
+                <h4>LINKS</h4>
+                <a href="#">About us</a>
+                <a href="recipes.html#contact">Contact us</a>
+                <a href="#">Customer Service</a>
+                <a href="#">FAQs</a>
+            </div>
+            <div class="col">
+                <h4>INFORMATION</h4>
+                <a href="#">Terms of Service</a>
+                <a href="#">Refund policy</a>
+                <a href="#">Press</a>
+            </div>
+            <div class="payment-icons">
+                <img src="assets/visa.png" alt="Visa">
+                <img src="assets/gpay.png" alt="Google Pay">
+                <img src="assets/rupay.png" alt="RuPay">
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="socials">
+                <a href="#">f</a> <a href="#">t</a> <a href="#">i</a>
+            </div>
+            <p>© 2026 NutriFit.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script>
+       
+        if (typeof displayCart === 'function') {
+            displayCart();
+        }
+    </script>
+</body>
+
+</html>
